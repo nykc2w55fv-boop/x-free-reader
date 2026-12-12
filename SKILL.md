@@ -91,7 +91,7 @@ pip3 install playwright && python3 -m playwright install chromium
 - `/2/search`、`/2/search/users`：恒 404/503，X 已收紧未授权搜索
 - 空时间线被映射成 `{"code":404,"results":[]}`，和「用户不存在」长得一样
 - 长文封面 `article.cover_media` 返回 `{}`，封面只能从 `https://fxtwitter.com/i/status/<id>` 页面取
-- `count` 只是上限提示，实际按接口给多少返回（常见 11-13 条）
+- `count` 只是上限提示，接口常一次给 11-13 条；脚本在本地按时间再截断一次
 - 第三方镜像非官方维护，随时可能整站失效；失效就如实说，不要编造内容
 
 详细接口与字段、错误码、历史实测记录见 `references/fxtwitter-api.md`。

@@ -237,7 +237,8 @@ def cmd_user(args):
     data = fetch(url, want_results=True, allow_browser=not args.no_browser,
                  attempts=args.attempts)
     views = [tweet_view(t) for t in data.get('results') or []]
-    views = apply_filters(views, args.hours, args.min_likes)
+    views.sort(key=lambda v: -v['created_timestamp'])
+    views = apply_filters(views, args.hours, args.min_likes)[:count]
     if not args.no_fill_articles:
         views = fill_articles(views, not args.no_browser, args.attempts)
     if args.json:
@@ -261,7 +262,8 @@ def cmd_watch(args):
             data = fetch(url, want_results=True, allow_browser=not args.no_browser,
                          attempts=args.attempts)
             got = [tweet_view(t) for t in data.get('results') or []]
-            got = apply_filters(got, args.hours, args.min_likes)
+            got.sort(key=lambda v: -v['created_timestamp'])
+            got = apply_filters(got, args.hours, args.min_likes)[:args.count]
             for v in got:
                 if v['id'] in seen:
                     continue
@@ -360,7 +362,7 @@ def render_one(v):
 
 def render_watch(rows, errors, total):
     day = time.strftime('%Y-%m-%d')
-    lines = ['# X 监控 · %s · 回看 %d 条/号 · 通道 %s' % (day, total, CHANNEL['name'] or '?'), '',
+    lines = ['# X 监控 · %s · 通道 %s' % (day, CHANNEL['name'] or '?'), '',
              '名单 %d 个 · 本次新增 %d 条 · 异常 %d 个' % (total, len(rows), len(errors)), '']
     for v in rows:
         lines.append('## [%s] @%s · %s' % (v.get('category') or '', v['author'], v['created_at'][:16]))
