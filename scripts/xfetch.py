@@ -437,8 +437,8 @@ def main(argv=None):
         args.func(args)
     except FetchError as e:
         print('取数失败: %s' % e, file=sys.stderr)
-        print('提示：装浏览器通道 `pip install playwright && playwright install chromium`，'
-              '或过几分钟再试（fxtwitter 会间歇性对某些 IP 返回假错误）。', file=sys.stderr)
+        print('提示：装浏览器通道 `pip install playwright && playwright install chromium`；'
+              '镜像还会对高频 IP 限流（表现为连续 500/空结果），等几分钟再试，别密集重跑。', file=sys.stderr)
         return 2
     return 0
 
