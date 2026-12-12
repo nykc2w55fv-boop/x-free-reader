@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+out/
+seen.json
+watch_*.md
+watch_*.json
+.DS_Store

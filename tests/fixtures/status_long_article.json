@@ -1,0 +1,48 @@
+{
+ "code": 200,
+ "status": {
+  "id": "2131543712190837060",
+  "url": "https://x.com/Khazix0918/status/2131543712190837060",
+  "text": "https://x.com/i/article/2131542900769243136",
+  "created_at": "Sat Dec 12 00:16:37 +0000 2026",
+  "created_timestamp": 1797034597,
+  "likes": 1553,
+  "replies": 154,
+  "reposts": 110,
+  "bookmarks": 914,
+  "quotes": 84,
+  "views": 268545,
+  "is_note_tweet": false,
+  "lang": null,
+  "article": {
+   "title": "实测GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...",
+   "content": {
+    "blocks": [
+     {
+      "text": "大周末的，本来准备睡觉了。"
+     },
+     {
+      "text": "然后，OpenAI突然就发模型了。"
+     },
+     {
+      "text": " "
+     },
+     {
+      "text": "我昨天还跟朋友说，大概率不会发的，因为，按照过去两年的概率推算，OpenAI在周五发模型的概率，只有不到5%。"
+     },
+     {
+      "text": " "
+     },
+     {
+      "text": "结果，还是来了emmm。"
+     }
+    ]
+   }
+  },
+  "author": {
+   "screen_name": "Khazix0918",
+   "name": "数字生命卡兹克",
+   "followers": 140207
+  }
+ }
+}

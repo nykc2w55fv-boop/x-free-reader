@@ -1,0 +1,49 @@
+{
+ "code": 200,
+ "results": [
+  {
+   "id": "2131587013854089396",
+   "url": "https://x.com/Morris_LT/status/2131587013854089396",
+   "text": "高级的幽默是：在逻辑上成立，在常识上荒诞，在情绪上让人愉悦。",
+   "created_at": "Sat Dec 12 03:08:41 +0000 2026",
+   "created_timestamp": 1797044921,
+   "likes": 689,
+   "replies": 20,
+   "reposts": 59,
+   "bookmarks": 179,
+   "quotes": 4,
+   "views": 39452,
+   "is_note_tweet": false,
+   "article": {},
+   "author": {
+    "screen_name": "Morris_LT",
+    "name": "Morris",
+    "followers": 258120
+   }
+  },
+  {
+   "id": "2131585146654806053",
+   "url": "https://x.com/Morris_LT/status/2131585146654806053",
+   "text": "我们经常在X上看到说，主流媒体都是骗子。但自媒体里的骗子更多，每天信息轰炸，更不容易判断事实的真假，而主流媒体相对却可以。并不是说主流媒体会不会造假，而是造假成本高，他会发布相对真实的内容，但描述和解释背后，藏着希望让你看到的立场和角度。所以，从主流媒体看事件，剥离其解释；从自媒体看多视角，核实其事实；最后基于自己的位置、认知和逻辑，独立完成判断。",
+   "created_at": "Sat Dec 12 03:01:16 +0000 2026",
+   "created_timestamp": 1797044476,
+   "likes": 54,
+   "replies": 2,
+   "reposts": 4,
+   "bookmarks": 22,
+   "quotes": 3,
+   "views": 7244,
+   "is_note_tweet": true,
+   "article": {},
+   "author": {
+    "screen_name": "Morris_LT",
+    "name": "Morris",
+    "followers": 258120
+   }
+  }
+ ],
+ "cursor": {
+  "top": null,
+  "bottom": null
+ }
+}
