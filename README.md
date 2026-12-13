@@ -92,6 +92,21 @@ python3 scripts/xfetch.py watch --accounts accounts.txt --hours 36 --out-dir ./o
 
 **判据不是 HTTP 200，而是 `code == 200` 且 `results` 非空。** 这个镜像会把失败伪装成 200 空列表，或者 404 `User not found`（其实是限流抖动），同一 URL 换浏览器就正常。
 
+## 读评论（游客可见，无登录）
+
+```bash
+python3 scripts/xreplies.py 'https://x.com/<handle>/status/<id>'   # markdown
+python3 scripts/xreplies.py <id> --json                           # 结构化
+```
+
+约 3 秒，零依赖，不开浏览器。做法是解析 x.com 游客页的服务端渲染数据：按
+`"id":"VHdlZXRSZXN1bHRzOjx<base64>"` 切块拿正文、作者、时间，页面折叠掉的回复
+从 `all_tweet_ids` 取 id 走 fxtwitter 补。
+
+**只有游客可见的 3~4 条**，推文的 `replies` 计数是总数，两者分开报告。要全量必须上
+nitter 实例 + playwright，慢且要指定出口，见
+[references/comments-guest-page.md](references/comments-guest-page.md)。
+
 ## 作为技能给 agent 用
 
 - Hermes：把整个仓库拷进 `~/.hermes/skills/`，或只拷 `SKILL.md` 到技能目录。
